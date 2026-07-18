@@ -38,7 +38,7 @@ for (let app of config.apps) {
         }
 
         let pkg = app.activity || app.name;
-        await lib.startActivity(displayInfo.displayId, pkg, false);
+        await lib.startActivity(displayInfo.displayId, pkg);
         let taskId = await lib.getTaskId(displayInfo.displayId, app.name);
         if (taskId == null) throw new Error(`Couldn't find package ${pkg} on display ${displayInfo.displayId}`);
         for (let i = 0; i < 10; i++) { // make sure the windows don't resize themselves
