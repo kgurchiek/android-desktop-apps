@@ -1,0 +1,17 @@
+{
+  "name": "android-desktop",
+  "version": "1.0.0",
+  "description": "An adb wrapper that provides some helpful functions for working with apps on external displays on Android desktop mode",
+  "homepage": "https://github.com/kgurchiek/android-desktop#readme",
+  "bugs": {
+    "url": "https://github.com/kgurchiek/android-desktop/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kgurchiek/android-desktop.git"
+  },
+  "license": "ISC",
+  "author": "Kadrian Gurchiek",
+  "type": "module",
+  "main": "lib.js"
+}

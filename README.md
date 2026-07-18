@@ -1,4 +1,4 @@
-# android-desktop-manager
+# android-desktop
 An `adb` wrapper that provides some helpful functions for working with apps on external displays on Android desktop mode
 
 ## Usage
